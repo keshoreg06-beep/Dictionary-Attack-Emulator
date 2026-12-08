@@ -1,0 +1,19 @@
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+out/
+dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+.env.production
